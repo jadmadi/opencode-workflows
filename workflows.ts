@@ -10,7 +10,7 @@
 
 import { Plugin } from "@opencode/plugin"
 
-const VERSION = "2026.10.1"
+const VERSION = "2026.12.0"
 
 type Results = Record<string, string>
 
